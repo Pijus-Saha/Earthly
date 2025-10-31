@@ -49,7 +49,7 @@ The platform localizes sustainability education and provides features that combi
    - Import the provided `.sql` file (if available).
    - Update database credentials in `/config/db_connect.php`.
 4. **Run the Project**
-   - Visit: [http://localhost/Earthly-WebApp](http://localhost/Earthly)
+   - Visit: [http://localhost/Earthly](http://localhost/Earthly)
 
 ---
 
